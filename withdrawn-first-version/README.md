@@ -1,0 +1,1 @@
+WITHDRAWN. This is the first version of the Chase Model, kept for the record only. Its equations are withdrawn. Please read The Chase Model I and II instead. DOI: https://doi.org/10.5281/zenodo.25669044
